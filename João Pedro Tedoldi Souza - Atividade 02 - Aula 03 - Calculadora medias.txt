@@ -1,0 +1,159 @@
+﻿ATT 1
+package fag;
+import java.util.Scanner;
+public class Principal {
+        public static void main(String[] args) {
+                Scanner scanner = new Scanner(System.in);
+                
+                System.out.println("Digite o primeiro: "); //sysout + control + espaço
+                float n1 = scanner.nextFloat();
+                
+                System.out.println("Digite o segundo");
+                float n2 = scanner.nextFloat();
+                System.out.println("Digite o terceiro");
+                float n3 = scanner.nextFloat();
+                media(n1,n2,n3);
+                        
+                
+        }
+        public static float media(float a, float b, float c) {
+            float md = (a+b+c)/3;
+                
+            System.out.println(md);
+           
+                return md;
+        }
+}
+
+
+
+
+ATT 2 
+package fag;
+import java.util.Scanner;
+public class Principal {
+        public static void main(String[] args) {
+                Scanner scanner = new Scanner(System.in);
+                
+                System.out.println("Digite o primeiro: "); //sysout + control + espaço
+                float n1 = scanner.nextFloat();
+                
+                System.out.println("Digite o segundo");
+                float n2 = scanner.nextFloat();
+                System.out.println("Digite o terceiro");
+                float n3 = scanner.nextFloat();
+                float media = calcularMedia(n1,n2,n3);
+                verificarAprovacao(media);
+                
+        }
+        public static float calcularMedia(float a, float b, float c) {
+            float md = (a+b+c)/3;
+            System.out.println("Sua média é " + md);
+                return md;
+        }
+        public static void verificarAprovacao(float md){
+                if(md>=7){
+                        System.out.println("Aprovado gurizote parabéns!");
+                }else {
+                        System.out.println("Reprovado, F para vc");
+                }
+        }
+}
+
+
+ATT3
+package fag;
+import java.util.Scanner;
+public class Principal {
+        public static void main(String[] args) {
+                Scanner scanner = new Scanner(System.in);
+                String st;
+                
+                System.out.println("Insira seu nome");
+                String nm = scanner.nextLine();
+                System.out.println("Digite o primeiro: "); //sysout + control + espaço
+                float n1 = scanner.nextFloat();
+                
+                System.out.println("Digite o segundo");
+                float n2 = scanner.nextFloat();
+                System.out.println("Digite o terceiro");
+                float n3 = scanner.nextFloat();
+                float media = calcularMedia(n1,n2,n3);
+                verificarAprovacao(media);
+                if(media>=7){
+                        st = "Aprovado";} else {st = "Reprovado";};
+                exibirResultado(nm,media,st);
+                
+        }
+        public static float calcularMedia(float a, float b, float c) {
+            float md = (a+b+c)/3;
+            System.out.println("Sua média é " + md);
+                return md;
+        }
+        public static void verificarAprovacao(float md){
+                if(md>=7){
+                        System.out.println("Aprovado gurizote parabéns!");
+                }else {
+                        System.out.println("Reprovado, F para vc");
+                }
+        }
+        public static void exibirResultado(String nm, float md, String st){
+                System.out.println("Aluno: " + nm);
+                System.out.println("Média: " + md);
+                System.out.println("Status: " + st);
+        }
+}
+
+
+package fag;
+ATT 3 e 4
+import java.util.Scanner;
+public class Principal {
+        public static void main(String[] args) {
+                Scanner scanner = new Scanner(System.in);
+                
+                for(int i = 0;i<=3; i++) {
+                        String st;
+                        
+                        System.out.println("Insira seu nome ");
+                        String nm = scanner.nextLine();
+        
+                        System.out.println("Digite o primeiro: "); //sysout + control + espaço
+                        float n1 = scanner.nextFloat();
+                        
+                        System.out.println("Digite o segundo");
+                        float n2 = scanner.nextFloat();
+        
+                        System.out.println("Digite o terceiro");
+                        float n3 = scanner.nextFloat();
+        
+                        scanner.nextLine();
+                        
+                        float md = calcularMedia(n1,n2,n3);
+                        verificarAprovacao(md);
+                        if(md>=7){st = "Aprovado";} else {st = "Reprovado";};
+                        exibirResultado(nm,md,st);
+                        
+                }
+        }        
+        public static float calcularMedia(float a, float b, float c) {
+            float md = (a+b+c)/3;
+            System.out.println("Sua média é " + md);
+                return md;
+        }
+        public static void verificarAprovacao(float md){
+                if(md>=7){
+                        System.out.println("Aprovado gurizote parabéns!");
+                        System.out.println("");
+                }else {
+                        System.out.println("Reprovado, F para vc");
+                        System.out.println("");
+                }
+        }
+        public static void exibirResultado(String nm, float md, String st){
+                System.out.println("Aluno: " + nm);
+                System.out.println("Média: " + md);
+                System.out.println("Status: " + st);
+                System.out.println("");
+        }
+}
